@@ -14,6 +14,8 @@ I liked the idea of setting the map in an enviroment that was more natural and l
 <img width="1920" height="1080" alt="Rainforest idea" src="https://github.com/user-attachments/assets/6af19f72-3c63-4ef4-ad3b-0b8f591f0f29" />
 
 
+***
+
 
 ### Mood Board 2 - Frozen Mountain
 
@@ -21,6 +23,8 @@ The concept of a frozen level in a PvP shooter game is not something that I had 
 
 <img width="1920" height="1080" alt="Untitled design(1)" src="https://github.com/user-attachments/assets/599b4ed6-f391-4554-b121-74265e209ad9" />
 
+
+***
 
 
 ### Mood Board 3 - Lumber Yard
