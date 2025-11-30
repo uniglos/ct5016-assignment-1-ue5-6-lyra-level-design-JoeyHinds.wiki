@@ -25,7 +25,6 @@ I liked the idea of an industial setting and the idea of a Lumber yard seemed to
 
 <img width="1920" height="1080" alt="Untitled design(2)" src="https://github.com/user-attachments/assets/a04bba8f-2196-45bf-8be4-66d2f69ecaee" />
 
-
-
+***
 
 After creating all 3 story boards I have settled on a mix between idea 1 the "Jungle Temple" and idea 2 the "Frozen Mountain, the reason for this decition was for a variety of reasons. the combonation of the 2 ideas allows me to explore an idea that I've never seen before in a game mode of this type allowing it to stand out easily from other levels aswell as alowing  me to use the "structural" elements of the temple while using the simpler natural enviroment of the artic like area.
