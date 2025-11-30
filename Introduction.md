@@ -13,6 +13,7 @@ I liked the idea of setting the map in an enviroment that was more natural and l
 
 ### Mood Board 2 - Frozen Mountain
 
+The concept of a frozen level in a PvP shooter game is not something that I had seen often so I felt this concpt could work well and help the level stand out from others in the genre, I also felt like this sort enviroment could be easier to make in a whitebox as the icy area would allow for simpler shapes to make the foundation of the world aswell as making structures similar to that seen in the artic built which are typically more boxy.
 
 <img width="1920" height="1080" alt="Untitled design(1)" src="https://github.com/user-attachments/assets/599b4ed6-f391-4554-b121-74265e209ad9" />
 
