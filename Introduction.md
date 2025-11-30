@@ -2,6 +2,10 @@ For this assignment I have been taked with the design and creation of a 3rd pers
 
 To begin with I created a few mood moards based to help me decide on a visual astetic for the map, I did this first as I felt that knowing what sort of enviroment the map would be working with would impact heavily on the overall layout and design of the final product and would as such be necisary for the inital design phase.
 
+
+***
+
+
 ### Mood Board 1 - Jungle Temple
 
 I liked the idea of setting the map in an enviroment that was more natural and less "Urban" than typical shooter games tend to have while still having structural elements, with these ideas in mind I came up with the idea of a temple overtaken by a jungle allowing for structure in the form of the temples layout while feeling more natural.
