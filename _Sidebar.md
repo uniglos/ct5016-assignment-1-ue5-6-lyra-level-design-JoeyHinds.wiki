@@ -1,6 +1,6 @@
 # Home
 
-* [Home](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-JoeyHinds/wiki/1.-Home)
+* [Home](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-JoeyHinds/wiki#planning)
 
 # Planning
 
