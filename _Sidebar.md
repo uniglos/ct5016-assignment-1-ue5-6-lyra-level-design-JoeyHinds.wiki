@@ -1,3 +1,6 @@
+<img width="1212" height="155" alt="image" src="https://github.com/user-attachments/assets/77db046a-c2da-4fd5-a4d2-ac43bfcaed1e" />
+
+
 # Home
 
 * [Home](https://github.com/uniglos/ct5016-assignment-1-ue5-6-lyra-level-design-JoeyHinds/wiki#planning)
